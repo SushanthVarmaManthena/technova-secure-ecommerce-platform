@@ -1,0 +1,20 @@
+{% extends "emails/base_email.html" %}
+
+{% block content %}
+<p style="font-size:16px; margin-bottom:16px;">Hi there,</p>
+
+<p style="font-size:16px; line-height:1.6; margin-bottom:20px;">
+  Use the verification code below to complete your sign-in.
+</p>
+
+<div style="background:#f8fafc; border-left:4px solid #2563eb; border-radius:8px; padding:16px 20px; margin:20px 0; text-align:center;">
+  <p style="font-size:14px; margin:0 0 10px; color:#475569;">Your code</p>
+  <div style="font-size:28px; font-weight:700; letter-spacing:6px; color:#0f172a;">
+    {{ otp_code }}
+  </div>
+</div>
+
+<p style="font-size:15px; line-height:1.6; margin:0;">
+  This code expires in {{ expires_minutes }} minutes. If you didn't request this, you can ignore this email.
+</p>
+{% endblock %}

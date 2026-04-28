@@ -1,0 +1,48 @@
+{% extends "emails/base_email.html" %}
+
+{% block content %}
+<p style="font-size:16px; margin-bottom:20px;">Hi {{ first_name }},</p>
+
+<p style="font-size:16px; line-height:1.6; margin-bottom:20px;">
+  Welcome to <strong style="color:#2563eb;">TechNova</strong> - discover our products,
+  manage your account, and enjoy a premium storefront experience.
+</p>
+
+<div style="background:#f8fafc; border-left:4px solid #2563eb; border-radius:8px; padding:16px 20px; margin:20px 0;">
+  <p style="font-size:15px; margin:0 0 10px;">Here is what you can do right away:</p>
+  <ul style="padding-left:20px; margin:0; font-size:15px; line-height:1.6;">
+    <li>Browse curated collections</li>
+    <li>Save favorites and build wishlists</li>
+    <li>Track your orders and deliveries</li>
+    <li>Manage your profile and preferences</li>
+  </ul>
+</div>
+
+<p style="font-size:15px; line-height:1.6; margin:20px 0;">
+  We are excited to have you on board. Let us help you get started.
+</p>
+
+{% if dashboard_url %}
+<p style="margin:30px 0; text-align:center;">
+  <a href="{{ dashboard_url }}" style="
+        display:inline-block;
+        background:#2563eb;
+        color:#ffffff;
+        padding:14px 32px;
+        border-radius:10px;
+        text-decoration:none;
+        font-size:16px;
+        font-weight:600;
+        letter-spacing:0.3px;
+        box-shadow:0 4px 10px rgba(37,99,235,0.3);
+        transition:background 0.2s ease;">
+    Go to Your Dashboard
+  </a>
+</p>
+
+<p style="font-size:15px; line-height:1.6; margin:20px 0;">
+  Or copy and paste this link in your browser:<br/>
+  <span style="font-size:13px; color:#2563eb; word-break:break-all;">{{ dashboard_url }}</span>
+</p>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,35 @@
+{% extends "emails/base_email.html" %}
+
+{% block content %}
+<p style="font-size:16px; margin-bottom:16px;">Hi{% if first_name %} {{ first_name }}{% endif %},</p>
+
+<p style="font-size:16px; line-height:1.6; margin-bottom:20px;">
+  Welcome to TechNova! Please verify your email address to activate your account.
+</p>
+
+<p style="margin:30px 0; text-align:center;">
+  <a href="{{ verification_url }}" style="
+        display:inline-block;
+        background:#2563eb;
+        color:#ffffff;
+        padding:14px 32px;
+        border-radius:10px;
+        text-decoration:none;
+        font-size:16px;
+        font-weight:600;
+        letter-spacing:0.3px;
+        box-shadow:0 4px 10px rgba(37,99,235,0.3);
+        transition:background 0.2s ease;">
+    Verify Email
+  </a>
+</p>
+
+<p style="font-size:15px; line-height:1.6; margin:20px 0;">
+  Or copy and paste this link in your browser:<br/>
+  <span style="font-size:13px; color:#2563eb; word-break:break-all;">{{ verification_url }}</span>
+</p>
+
+<p style="font-size:15px; line-height:1.6; margin:20px 0 0; color:#64748b;">
+  If you did not request this, you can ignore this email.
+</p>
+{% endblock %}

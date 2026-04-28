@@ -1,0 +1,36 @@
+{% extends "emails/base_email.html" %}
+
+{% block content %}
+<p style="font-size:16px; margin-bottom:16px;">Hi{% if first_name %} {{ first_name }}{% endif %},</p>
+
+<p style="font-size:16px; line-height:1.6; margin-bottom:20px;">
+  Multi-factor authentication (MFA) was disabled on your account.
+</p>
+
+<div style="background:#fef3c7; border-left:4px solid #f59e0b; border-radius:8px; padding:16px 20px; margin:20px 0;">
+  <p style="font-size:14px; margin:0; color:#92400e;">
+    Your account no longer has an extra layer of security. Consider re-enabling MFA.
+  </p>
+</div>
+
+<p style="font-size:15px; line-height:1.6; margin:20px 0;">
+  If this was not you, we recommend changing your password immediately.
+</p>
+
+<p style="margin:30px 0; text-align:center;">
+  <a href="{{ dashboard_url|default:'/dashboard' }}" style="
+        display:inline-block;
+        background:#2563eb;
+        color:#ffffff;
+        padding:14px 32px;
+        border-radius:10px;
+        text-decoration:none;
+        font-size:16px;
+        font-weight:600;
+        letter-spacing:0.3px;
+        box-shadow:0 4px 10px rgba(37,99,235,0.3);
+        transition:background 0.2s ease;">
+    Go to Dashboard
+  </a>
+</p>
+{% endblock %}
