@@ -1,0 +1,32 @@
+[Unit]
+Description=TechNova Celery Beat
+After=network-online.target redis.service postgresql.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/var/www/technova-storefront/backend
+EnvironmentFile=/var/www/technova-storefront/backend/.env
+Environment=DJANGO_SETTINGS_MODULE=config.settings
+Environment=PATH=/var/www/technova-storefront/.venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin
+
+RuntimeDirectory=technova-celery
+RuntimeDirectoryMode=0755
+StateDirectory=technova-celery
+StateDirectoryMode=0755
+
+ExecStart=/var/www/technova-storefront/.venv/bin/celery \
+  -A config beat \
+  -l info \
+  --pidfile=/run/technova-celery/beat.pid \
+  --schedule=/var/lib/technova-celery/beat-schedule
+
+Restart=on-failure
+RestartSec=15
+TimeoutStopSec=60
+KillSignal=SIGTERM
+
+[Install]
+WantedBy=multi-user.target

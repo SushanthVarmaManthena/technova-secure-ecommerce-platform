@@ -1,0 +1,24 @@
+[Unit]
+Description=TechNova Frontend Next.js Service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/var/www/technova-storefront/frontend
+Environment=NODE_ENV=production
+EnvironmentFile=/var/www/technova-storefront/frontend/.env
+Environment=PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin
+
+ExecStart=/usr/bin/env npm run start -- --port 3000
+
+Restart=always
+RestartSec=5
+TimeoutStopSec=30
+KillSignal=SIGTERM
+LimitNOFILE=65535
+
+[Install]
+WantedBy=multi-user.target
