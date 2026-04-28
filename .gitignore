@@ -1,0 +1,126 @@
+# Python/Django
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+# lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.manifest
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+*.mo
+*.pot
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+instance/
+.webassets-cache
+.scrapy
+docs/_build/
+target/
+.ipynb_checkpoints
+.python-version
+celerybeat-schedule
+*.sage.py
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.spyderproject
+.spyproject
+.ropeproject
+/site
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+staticfiles/
+media/
+static/
+*.pid
+*.seed
+*.pid.lock
+celerybeat.pid
+settings/local.py
+settings/production.py
+my_settings.py
+logs/
+
+# Node/Next
+node_modules/
+.pnpm-store/
+.next/
+out/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+deployment/production/nginx/backend copy.conf
+deployment/production/nginx/frontend copy.conf
+deployment/production/systemd/technova-frontend copy.service
+frontend/.env copy
+TechNova.docx
+ACHIEVEMENTS.md
+deployment/production/config.md
+backend/.env production
+frontend/.env production
+deployment/production/nginx/backend copy 2.conf
+deployment/production/BACKEND.md
+backend/mailing/templates/emails/test_email.html
+backend/core/management/commands/send_test_email.py
+deployment/production/FRONTEND.md
+TechNova.pdf
+PROJECT_PROGRESS.docx
+PROJECT_PROGRESS.md
+backend/reqs.txt
+.codex
+ppt.md
+ppt.pdf
+PPT Presentation file Submission Grp\#.ppt.pdf
