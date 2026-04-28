@@ -1,0 +1,3 @@
+"""
+Migrations for core app.
+"""
